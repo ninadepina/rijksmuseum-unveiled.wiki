@@ -1,6 +1,6 @@
 As for the kick-off from the minor Web Design & Development and the Web App from Scratch course, we got the assignment to create a digital business card in HTML, CSS & Javascript.
 
-**User story:** As a potential internship company, I want to get a nice first impression of a student online, so that I can make an assessment of whether to invite the student for an interview.
+__**User story:**__ As a potential internship company, I want to get a nice first impression of a student online, so that I can make an assessment of whether to invite the student for an interview.
 
 ---
 

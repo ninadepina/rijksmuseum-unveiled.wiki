@@ -1,0 +1,1 @@
+![breakdownRijks](https://user-images.githubusercontent.com/89778503/218432705-98d193de-718b-4ef7-b286-bbbbc2cd93b9.png)

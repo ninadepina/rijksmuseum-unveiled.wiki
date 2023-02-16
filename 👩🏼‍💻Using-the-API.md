@@ -84,3 +84,7 @@ searchForm.addEventListener('submit', (e) => {
     fetchData();
 });
 ```
+
+---
+
+I've added more javascript (removing old data on new search, error handling, etc.) to these files to improve the functionality. You can see the files [here](https://github.com/ninadepina/web-app-from-scratch-2223/tree/main/rijksmuseum/scripts/data)

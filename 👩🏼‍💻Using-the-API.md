@@ -1,5 +1,4 @@
 ## 👩🏼‍💻Fetching data
-
 ```javascript
 const fetchData = async () => {
 
@@ -25,6 +24,8 @@ const fetchData = async () => {
     getData(data.artObjects);
 };
 ```
+
+## 👩🏼‍💻Getting data
 ```javascript 
 const getData = (artObjects) => {
     
@@ -47,6 +48,8 @@ const getData = (artObjects) => {
     displayData(artInfo);
 };
 ```
+
+## 👩🏼‍💻Displaying data
 ```javascript
 const displayData = (artInfo) => {
     const searchResultsContainer = document.querySelector('.mainContent > section:last-of-type');
@@ -87,4 +90,5 @@ searchForm.addEventListener('submit', (e) => {
 
 ---
 
+### Side note
 I've added more javascript (removing old data on new search, error handling, etc.) to these files to improve the functionality. You can see the files [here](https://github.com/ninadepina/web-app-from-scratch-2223/tree/main/rijksmuseum/scripts/data)

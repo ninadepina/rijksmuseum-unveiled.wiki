@@ -4,7 +4,7 @@ Routing is an essential part of building a SPA because it enables users to navig
 
 Without routing, it would be challenging to create a seamless user experience for your SPA. Users would have to manually refresh the page or navigate through complex menu systems to access different views within the application. This can be frustrating and may lead to a high bounce rate or user abandonment.
 
-## 🗺️Hash based routing
+## 🗺️ Hash based routing
 In hash-based routing, the application uses the URL fragment identifier (the part of the URL after the '#' symbol) to represent different views or components within the application. For example, the URL `https://example.com/#/home` might represent the home view, while `https://example.com/#/about` represents the about view.
 
 Pros | Cons 
@@ -13,7 +13,7 @@ Simple to implement and works well in older browsers that do not support the HTM
 It is easy to encode and decode state parameters in the URL hash | The hash part of the URL is not sent to the server, which means that search engines may not be able to crawl the content of the application
 The application can quickly respond to URL changes without having to reload the entire page | 
 
-## 🗺️Path based routing
+## 🗺️ Path based routing
 In path-based routing, the application uses the actual URL path to represent different views or components within the application. For example, the URL `https://example.com/home` might represent the home view, while `https://example.com/about` represents the about view.
 
 Pros | Cons

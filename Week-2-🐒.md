@@ -18,3 +18,4 @@ As for the final assignment of the [Web App from Scratch course](https://github.
 
 ## Improving the application
 * [📁Refactoring](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/📁Refactoring)
+* [☠️ Skeleton loading](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/☠%EF%B8%8FSkeleton-loading)

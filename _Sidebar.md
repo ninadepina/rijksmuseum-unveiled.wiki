@@ -14,7 +14,6 @@
     * [📁 Refactoring](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/📁Refactoring)
     * [☠️ Skeleton loading](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/☠%EF%B8%8FSkeleton-loading)
 
-
 * [Week 3 🛠]()
     * [🗺 Routing](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/🗺%EF%B8%8FRouting)
 

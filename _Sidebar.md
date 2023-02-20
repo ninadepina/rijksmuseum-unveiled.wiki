@@ -1,15 +1,17 @@
 [Dutch Delights: Rijksmuseum Unveiled](https://github.com/ninadepina/web-app-from-scratch-2223/wiki)
 
-## Proces
-* [Week 1: 'Business Card'🤸🏽‍♀️](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/Week-1:-'Business-Card'%F0%9F%A4%B8%F0%9F%8F%BD%E2%80%8D%E2%99%80%EF%B8%8F)
-    * [✍🏼HTML/CSS breakdown sketch](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/%E2%9C%8D%F0%9F%8F%BCHTML-CSS-breakdown-sketch)
-    * [👩🏼‍💻Using the Tribe API](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/%F0%9F%91%A9%F0%9F%8F%BC%E2%80%8D%F0%9F%92%BBUsing-the-Tribe-API)
-* [Week 2: 'RijksData'🐒](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/Week-2:-'RijksData'%F0%9F%90%92)
-    * [✍🏼Lo-Fi wireflow sketch](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/%E2%9C%8D%F0%9F%8F%BCLo-Fi-wireflow-sketch)
-    * [✍🏼HTML/CSS/JS breakdown sketch](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/%E2%9C%8D%F0%9F%8F%BCHTML-CSS-JS-breakdown-sketch)
-    * [🎨Hi-Fi sketches](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/%F0%9F%8E%A8Hi-Fi-sketches)
-    * [👩🏼‍💻Using the RijksData API](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/%F0%9F%91%A9%F0%9F%8F%BC%E2%80%8D%F0%9F%92%BBUsing-the-RijksData-API)
-* [Week 3: 'RijksData'🐒]()
+## 'Business Card'
+* [Week 1 🤸🏽‍♀️](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/Week-1:-'Business-Card'%F0%9F%A4%B8%F0%9F%8F%BD%E2%80%8D%E2%99%80%EF%B8%8F)
+    * [✍🏼 HTML/CSS breakdown sketch](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/%E2%9C%8D%F0%9F%8F%BCHTML-CSS-breakdown-sketch)
+    * [👩🏼‍💻 Using the Tribe API](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/%F0%9F%91%A9%F0%9F%8F%BC%E2%80%8D%F0%9F%92%BBUsing-the-Tribe-API)
+
+## 'RijksData'
+* [Week 2 🐒](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/Week-2:-'RijksData'%F0%9F%90%92)
+    * [✍🏼 Lo-Fi wireflow sketch](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/%E2%9C%8D%F0%9F%8F%BCLo-Fi-wireflow-sketch)
+    * [✍🏼 HTML/CSS/JS breakdown sketch](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/%E2%9C%8D%F0%9F%8F%BCHTML-CSS-JS-breakdown-sketch)
+    * [🎨 Hi-Fi sketches](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/%F0%9F%8E%A8Hi-Fi-sketches)
+    * [👩🏼‍💻 Using the RijksData API](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/%F0%9F%91%A9%F0%9F%8F%BC%E2%80%8D%F0%9F%92%BBUsing-the-RijksData-API)
+* [Week 3 🛠]()
     * [🗺 Routing](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/🗺%EF%B8%8FRouting)
 
 

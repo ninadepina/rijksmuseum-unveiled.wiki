@@ -1,0 +1,7 @@
+Refactoring your code is the process of improving the design and quality of your code without changing its functionality. It involves making changes to the structure, organisation, and readability of your code to make it easier to understand, maintain, and extend in the future.
+
+I refactored my code that was all together in one file, into multiple different files (so called modules). This provides several benefits, including:
+- **Improved organization:** Modules allow you to break your code into smaller, more manageable pieces. This makes it easier to find and understand code, as well as to make changes to specific parts of your program without affecting the rest of it.
+- **Encapsulation:** By dividing your code into modules, you can better encapsulate functionality and data, making it easier to understand and maintain. This can also help you to avoid naming conflicts and other issues that can arise when code is tightly coupled.
+- **Reusability:** Modules can be reused across different parts of your program, or even in different programs altogether. This can save you time and effort when writing new code, as you can simply import and use the existing module rather than reinventing the wheel.
+- **Simpler testing:** When your code is organised into modules, it becomes easier to test individual parts of your program in isolation. This can help you to identify and fix issues more quickly, and to ensure that your code is functioning as intended.

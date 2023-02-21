@@ -16,5 +16,4 @@
 
 * [Week 3 🛠]()
     * [🗺 Routing](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/🗺%EF%B8%8FRouting)
-
-
+    * [📝 Autocomplete](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/📝Autocomplete)

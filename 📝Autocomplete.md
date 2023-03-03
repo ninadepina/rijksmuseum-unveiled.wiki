@@ -29,7 +29,7 @@ const autocomplete = (input, array) => {
 	currentFocus = -1;
 
 	// Creates a new div element to hold the autocomplete items
-	autocompleteList = document.createElement('div');
+	autocompleteList = document.createElement('ul');
 	autocompleteList.setAttribute('id', this.id + 'autocompleteList');
 	autocompleteList.setAttribute('class', 'autocompleteItems');
 
@@ -40,7 +40,7 @@ const autocomplete = (input, array) => {
 	for (i = 0; i < array.length; i++) {
 	    if (array[i].toUpperCase().indexOf(value.toUpperCase()) > -1) {
 		// Creates a new div element for the autocomplete item and highlights the matching part of the string
-		autocompleteItem = document.createElement('div');
+		autocompleteItem = document.createElement('li');
 		let suggestion = array[i].replace(new RegExp(value, 'gi'), '<strong>$&</strong>');
 		autocompleteItem.innerHTML = suggestion;
 		// Adds a hidden input element with the value of the item for use when an item is clicked
@@ -69,16 +69,21 @@ const autocomplete = (input, array) => {
 	if (x) x = x.getElementsByTagName('div');
 
 	// Handles arrow key and enter key events
-	if (e.key === 'ArrowDown') {
-	    currentFocus++;
-	    addActive(x);
-	} else if (e.key === 'ArrowUp') {
-	    currentFocus--;
-	    addActive(x);
-	} else if (e.key === 'Enter') {
-	    if (currentFocus > -1) {
-		if (x) x[currentFocus].click();
-	    }
+	switch (e.key) {
+	    case 'ArrowDown':
+		currentFocus++;
+		addActive(x);
+		break;
+	    case 'ArrowUp':
+		currentFocus--;
+		addActive(x);
+		break;
+	    case 'Enter':
+		if (currentFocus > -1 && x) {
+		    x[currentFocus].click();
+		}
+		closeAllLists();
+		break;
 	}
     });
 
@@ -87,10 +92,10 @@ const autocomplete = (input, array) => {
 	if (!x) return false;
 	// remove active class from all autocomplete items
 	removeActive(x);
-	// set focus index to 0 if it exceeds number of autocomplete items
-	if (currentFocus >= x.length) currentFocus = 0;
-	// set focus index to the last item if it is less than 0
-	if (currentFocus < 0) currentFocus = x.length - 1;
+	// keeps focus on last autocomplete item when last item is reached
+	if (currentFocus >= x.length) currentFocus = x.length -1;
+	// keeps focus on top autocomplete item when top item is reached
+	if (currentFocus < 0) currentFocus = 0;
 	// add active class to the item at the current focus index
 	x[currentFocus].classList.add('autocompleteActive');
         // ensure that the active suggestion is always visible in the autocomplete list

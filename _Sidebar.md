@@ -19,4 +19,4 @@
     * [📝 Autocomplete](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/📝Autocomplete)
 
 * [Week 4 🎁]()
-    * [🎨 Filtering on color]()
+    * [🎨 Filtering on color](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/🎨Filtering-on-color)

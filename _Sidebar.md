@@ -18,5 +18,5 @@
     * [🗺 Routing](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/🗺%EF%B8%8FRouting)
     * [📝 Autocomplete](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/📝Autocomplete)
 
-* [Week 4 🎁]()
+* [Week 4 🎁](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/Week-4-🎁)
     * [🎨 Filtering on color](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/🎨Filtering-on-color)

@@ -20,3 +20,4 @@
 
 * [Week 4 🎁](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/Week-4-🎁)
     * [🎨 Filtering on color](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/🎨Filtering-on-color)
+    * [📈 Activity diagram](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/📈Activity-diagram)

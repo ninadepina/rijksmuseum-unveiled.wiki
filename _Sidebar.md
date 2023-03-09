@@ -21,3 +21,4 @@
 * [Week 4 🎁](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/Week-4-🎁)
     * [🎨 Filtering on color](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/🎨Filtering-on-color)
     * [📈 Activity diagram](https://github.com/ninadepina/web-app-from-scratch-2223/wiki/📈Activity-diagram)
+    * [🧑🏼‍🎨 Design review](https://github.com/ninadepina/rijksmuseum-unveiled/wiki/🧑🏼%E2%80%8D🎨Design-review)
